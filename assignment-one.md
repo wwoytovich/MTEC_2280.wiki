@@ -6,12 +6,12 @@ feature
 capslock light goes on  
 
 
-input
-train pulls into station
-output
-doors open
-feature
-conductor reads possible transfers
+input  
+train pulls into station  
+output  
+doors open  
+feature  
+conductor reads possible transfers  
 
 input  
 press power button  
