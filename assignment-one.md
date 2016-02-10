@@ -13,21 +13,23 @@ doors open
 feature
 conductor reads possible transfers
 
-input
-press power button
-output
-power is toggled
-feature
-power LED goes on
-input
-get mail is run
-output
-mail is gotten
-feature
-"you've got mail!"
-input
-plug in computer to switch
-output
-computer goes on the network
-feature
-as data is passes flash LED to indicate traffic
+input  
+press power button  
+output  
+power is toggled  
+feature  
+power LED goes on  
+
+
+input  
+get mail is run  
+output  
+mail is gotten  
+feature  
+"you've got mail!"  
+input  
+plug in computer to switch  
+output  
+computer goes on the network  
+feature  
+as data is passes flash LED to indicate traffic  
