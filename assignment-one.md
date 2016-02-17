@@ -26,7 +26,9 @@ get mail is run
 output  
 mail is gotten  
 feature  
-"you've got mail!"  
+"you've got mail!"    
+  
+
 input  
 plug in computer to switch  
 output  
