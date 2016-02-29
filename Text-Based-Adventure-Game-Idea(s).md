@@ -1,3 +1,15 @@
+# RNG Dungeon Crawl
+## its the mash, the monster mash
+## Mashups of monsters you know will be the "Boss" at the end of the level
+## Ultra Hard OFFICE SPACE crawl level with tons of cubicles included as impossible mode!
+### Stage One: Dracula + Oscar the Grouch
+### Stage Two: Jaws + Swiper the Fox
+### Stage Three: Frankenstein + Donald Trump
+### Stage Four: Godzilla + Jar Jar Binks
+### Stage Five: Edward Scissorhands + Cruella DeVille
+### BONUS STAGE: Cubicles - What Would you say you do here?
+
+
 # Ride the subway: with  
 ## [MTA HORROR EDITION MODE INCLUDED]  
   
