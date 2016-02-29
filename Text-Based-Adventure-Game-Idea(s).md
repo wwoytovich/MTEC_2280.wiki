@@ -14,5 +14,5 @@ real time + people + no delays
 step 4  
 realtime + delays + people  
   
-MTA HORROR EDITION MODE 
+MTA HORROR EDITION MODE   
 realtime + delays + people + sleep deprivation  
