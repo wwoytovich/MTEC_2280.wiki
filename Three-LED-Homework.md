@@ -3,7 +3,9 @@ This is a project that uses three leds to verify user input and show status of p
 
 
 Here is a link to the [code](https://github.com/wwoytovich/MTEC_2280/blob/master/Arduino%20Rotation%20Status)  
-Here is a link to a [video] (https://vimeo.com/161413852) 
-Password is "123"  
+Here is a link to a [video] (https://vimeo.com/161413852)   
+  
+Password is "123"    
+
 
 ![Holy shit!](https://github.com/wwoytovich/MTEC_2280/blob/master/IMAG0047%5B1%5D.jpg)  
