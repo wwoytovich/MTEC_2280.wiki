@@ -10,5 +10,10 @@
 
 [Shared Repository for Text-based adventure game](https://github.com/wwoytovich/MTEC2280_TextBasedAdventureGame) 
 
-[Python Code for Text Based Adventure game](https://github.com/wwoytovich/MTEC2280_TextBasedAdventureGame/blob/master/Escape%20From%20Base_10.py)
+[Python Code for Text Based Adventure game](https://github.com/wwoytovich/MTEC2280_TextBasedAdventureGame/blob/master/Escape%20From%20Base_10.py)  
 
+[Three LED Homework](https://github.com/wwoytovich/MTEC_2280/wiki/Three-LED-Homework)  
+
+[week 10 hw](https://github.com/wwoytovich/MTEC_2280/wiki/week-10-hw-Dual-Button-w--LED)  
+
+[week 11 hw](https://github.com/wwoytovich/MTEC_2280/wiki/Week-11-HW)
