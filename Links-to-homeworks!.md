@@ -17,3 +17,6 @@
 [week 10 hw](https://github.com/wwoytovich/MTEC_2280/wiki/week-10-hw-Dual-Button-w--LED)  
 
 [week 11 hw](https://github.com/wwoytovich/MTEC_2280/wiki/Week-11-HW)
+
+
+[Arduino Project Code Wiki, all documents for the arduino project here](https://github.com/wwoytovich/MTEC_2280/wiki/Link-To-GAME-WIKI)
